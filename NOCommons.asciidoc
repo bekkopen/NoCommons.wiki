@@ -14,6 +14,7 @@ Bli med!!
 
 = Oppgaver
 Tanken er at vi skal lage et java bibliotek som støtter ting som er "typisk norsk", dvs :
+
 *  Personnummer
 **  validering
 **  generering (nyttig for testing)
