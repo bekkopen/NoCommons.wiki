@@ -1,4 +1,6 @@
-The NoCommons library is a collection of helper classes for manipulation and validation of data specific to Norway and Norwegian citizens.
+*Summary in english*: The NoCommons library is a collection of helper classes for manipulation, generation and validation of data specific to Norway and Norwegian citizens.
+
+NoCommons-biblioteket er en samling hjelpeklasser for manipulering, generering og validering av data spesifikt for Norge og norske innbyggere.
 
 Site: http://bekkopen.github.com/NoCommons/
 
@@ -75,6 +77,9 @@ Tanken er at vi skal lage et javabibliotek som støtter ting som er "typisk nors
 * Stein Inge Morisbak
 
 Bli med!!
+
+= Bruksanvisninger for utviklere
+* [[Generering av site for GitHub]]
 
 = Lenker
 * Den gamle Maven site'en for prosjektet ligger her: http://boss.bekk.no/nocommons/
