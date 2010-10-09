@@ -1,0 +1,9 @@
+* `mvn clean site`
+* `mkdir ../tmp`
+* `cp target/site/* ../tmp/`
+* `git checkout gh-pages`
+* `rm -Rf *`
+* `cp ../tmp/* .`
+* `git add .`
+* `git commit -m"Ny site-generering"`
+* `git push origin gh-pages`
