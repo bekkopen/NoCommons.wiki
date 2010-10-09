@@ -1,5 +1,3 @@
-Maven site for prosjektet ligger her: http://boss.bekk.no/nocommons/
-
 = Utviklere
 
 * Per Kristian Mengshoel
@@ -12,7 +10,7 @@ Maven site for prosjektet ligger her: http://boss.bekk.no/nocommons/
 Bli med!!
 
 = Oppgaver
-Tanken er at vi skal lage et java bibliotek som støtter ting som er "typisk norsk", dvs :
+Tanken er at vi skal lage et javabibliotek som støtter ting som er "typisk norsk", dvs :
 
 *  Personnummer
 **  validering
@@ -74,3 +72,6 @@ Tanken er at vi skal lage et java bibliotek som støtter ting som er "typisk nor
 * Eksempel på AJAXifisering vha NoCommons
 ** Adresse
 ** Bankgiro
+
+= Lenker
+* Den gamle Maven site'en for prosjektet ligger her: http://boss.bekk.no/nocommons/
