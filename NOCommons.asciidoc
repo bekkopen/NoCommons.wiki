@@ -1,8 +1,7 @@
-= Maven site
-Maven site for prosjektet ligger her :
-http://boss.bekk.no/nocommons/
+Maven site for prosjektet ligger her: http://boss.bekk.no/nocommons/
 
 = Utviklere
+
 * Per Kristian Mengshoel
 * Håvard Nesvold
 * Eivind Waaler
