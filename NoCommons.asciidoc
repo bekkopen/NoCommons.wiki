@@ -83,4 +83,4 @@ Bli med!!
 * [[Generering av site for GitHub]]
 
 = Lenker
-* Den gamle Maven site'en for prosjektet ligger her: [[http://boss.bekk.no/nocommons/]]
+* Den gamle Maven site'en for prosjektet ligger her: [[http://bekkopen.github.io/NoCommons/]]
