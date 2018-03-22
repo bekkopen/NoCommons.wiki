@@ -81,6 +81,3 @@ Bli med!!
 
 = Bruksanvisninger for utviklere
 * [[Generering av site for GitHub]]
-
-= Lenker
-* Den gamle Maven site'en for prosjektet ligger her: [[http://bekkopen.github.io/NoCommons/]]
